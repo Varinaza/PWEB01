@@ -1,0 +1,504 @@
+/* =========================================
+   RESET & VARIABEL TEMA BTR BY VITALITY
+   ========================================= */
+:root {
+    --bg-dark: #0a0a0c;
+    --bg-card: #141418;
+    --bg-card-hover: #1c1c22;
+    --btr-red: #e50914;
+    --btr-red-dark: #b20710;
+    --vitality-yellow: #ffb800;
+    --text-main: #f4f4f6;
+    --text-muted: #a0a0ab;
+    --border-color: #272730;
+    --font-heading: 'Segoe UI', Impact, 'Arial Black', sans-serif;
+    --font-body: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================
+   HEADER & NAVIGASI UTAMA
+   ========================================= */
+header {
+    background-color: rgba(10, 10, 12, 0.95);
+    border-bottom: 2px solid var(--btr-red);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.brand-logo span.btr {
+    color: var(--btr-red);
+}
+
+.brand-logo span.vitality {
+    color: var(--vitality-yellow);
+    font-size: 0.95rem;
+    background: rgba(255, 184, 0, 0.12);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid var(--vitality-yellow);
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    transition: all 0.25s ease;
+    color: var(--text-muted);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: var(--btr-red);
+    color: #ffffff;
+}
+
+/* =========================================
+   HERO SECTION (HOME)
+   ========================================= */
+.hero {
+    background: linear-gradient(135deg, rgba(229, 9, 20, 0.22) 0%, rgba(10, 10, 12, 0.96) 55%, rgba(255, 184, 0, 0.15) 100%),
+                url('ALL DIVISI.jpg') center/cover no-repeat;
+    padding: 5.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.badge-collab {
+    display: inline-block;
+    background-color: rgba(255, 184, 0, 0.15);
+    color: var(--vitality-yellow);
+    border: 1px solid var(--vitality-yellow);
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.hero h1 span {
+    color: var(--btr-red);
+}
+
+.hero p {
+    color: #d1d1db;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.8px;
+    border-radius: 5px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--btr-red);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--btr-red-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--vitality-yellow);
+    border: 2px solid var(--vitality-yellow);
+}
+
+.btn-outline:hover {
+    background-color: var(--vitality-yellow);
+    color: #0a0a0c;
+}
+
+/* =========================================
+   CONTAINER & SECTION UMUM
+   ========================================= */
+main {
+    flex: 1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem;
+}
+
+.section-header {
+    margin-bottom: 2.5rem;
+    border-left: 5px solid var(--btr-red);
+    padding-left: 1rem;
+}
+
+.section-header h2 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   GRID KARTU (DIVISI, STATISTIK, ABOUT)
+   ========================================= */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--btr-red);
+}
+
+.card-img {
+    width: 100%;
+    aspect-ratio: 4 / 5; /* Ubah ke 4 / 3 jika poster masih sedikit terpotong */
+    height: auto;
+    object-fit: cover;
+    object-position: top center; /* Memprioritaskan bagian atas poster agar teks & kepala tidak terpotong */
+    border-bottom: 2px solid var(--btr-red);
+}
+
+.card-img-landscape {
+    aspect-ratio: 4 / 3; /* Gunakan 4 / 3 untuk rasio landscape (lebar > tinggi) */
+    object-fit: contain; /* Agar logo & maskot terlihat utuh tanpa terpotong */
+    background-color: #0e0e12;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    background-color: rgba(229, 9, 20, 0.15);
+    color: var(--btr-red);
+    margin-bottom: 0.75rem;
+}
+
+.card-tag.gold {
+    background-color: rgba(255, 184, 0, 0.15);
+    color: var(--vitality-yellow);
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 0.6rem;
+}
+
+.roster-list {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.roster-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.35rem 0;
+    font-size: 0.9rem;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+}
+
+.roster-list li:last-child {
+    border-bottom: none;
+}
+
+.role-badge {
+    color: var(--vitality-yellow);
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   TABEL MATCH & TURNAMEN
+   ========================================= */
+.table-wrapper {
+    overflow-x: auto;
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 2.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: #1a1a20;
+    color: var(--vitality-yellow);
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.8px;
+}
+
+tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.status-win {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.status-upcoming {
+    background-color: rgba(255, 184, 0, 0.15);
+    color: var(--vitality-yellow);
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   TIMELINE SEJARAH (2026 -> 2018)
+   ========================================= */
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+    border-left: 3px solid var(--btr-red);
+    margin-left: 0.5rem;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2.2rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -2.65rem;
+    top: 1.5rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--vitality-yellow);
+    border: 3px solid var(--btr-red);
+}
+
+.timeline-year {
+    display: inline-block;
+    background-color: var(--btr-red);
+    color: #fff;
+    font-weight: 800;
+    padding: 0.2rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.timeline-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-item p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   FORMULIR UMPAN BALIK
+   ========================================= */
+.form-container {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 2.2rem;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.45rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #0e0e12;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--vitality-yellow);
+}
+
+.radio-group {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.4rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    background-color: #070709;
+    border-top: 1px solid var(--border-color);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+footer span {
+    color: var(--vitality-yellow);
+    font-weight: 600;
+}
