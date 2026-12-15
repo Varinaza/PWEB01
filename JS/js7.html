@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Login</title>
+</head>
+<body>
+    <h1>Latihan Login</h1>
+    <form id="formLogin">
+        <label for="username">Username</label>
+        <input id="username" type="text" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" required>
+        <button id="tombolLogin" type="button" onclick="kirimLogin()">
+            Masuk
+        </button>
+    </form>
+    <p id="pesan" role="status">Anda memiliki 3 kesempatan.</p>
+
+    <script>
+        var form = document.getElementById("formLogin");
+        var username = document.getElementById("username");
+        var password = document.getElementById("password")
+        var tombol = document.getElementById("tombolLogin");
+        var pesan = document.getElementById("pesan");
+        var lanjutkan;
+
+        function tungguKlik() {
+            return new Promise(function (selesai) { lanjutkan = selesai;});
+        }
+
+        function kirimLogin() {
+            if (form.reportValidity()) {lanjutkan();}
+        }
+
+        async function mulaiLogin() {
+            for (var percobaan = 1; percobaan <= 3; percobaan++) {
+                await tungguKlik();
+                if (username.value == "asia" && password.value == "kuliahasik") {
+                        pesan.textContent = "Login berhasil";
+                        break;
+                    }
+                    var sisa = 3 - percobaan;
+                    if (sisa > 0) {
+                        pesan.textContent = "Login gagal. Sisa percobaan: " + sisa;
+                    } else {
+                        pesan.textContent = "Login gagal. Kesempatan habis.";}
+                    password.value = "";
+            }
+            tombol.disabled = true;
+        } mulaiLogin();
+    </script>
+</body>
+</html>

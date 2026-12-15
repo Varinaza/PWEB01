@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Ganjil atatu Genap</title>
+</head>
+<body>
+    <script>
+        var masukan = window.prompt("Masukan bilangan bulat: ");
+
+        if (masukan != null) {
+            var angka = Number(masukan);
+
+            if (masukan.trim() == "" || Number.isNaN(angka)) {
+                window.alert("Input bukan angka. ");
+            } else if (!Number.isInteger(angka)) {
+                window.alert("Masukkan bilangan bulat,");
+            } else if (angka % 2 == 0) {
+                window.alert(angka + " adalah bilangan genap.");
+            } else {
+                window.alert(angka + " adalah bilangan ganjil.");
+            }
+        }
+    </script>
+</body>
+</html>
